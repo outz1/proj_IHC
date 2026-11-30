@@ -123,12 +123,13 @@ O servidor escuta somente em `127.0.0.1` e serve apenas `index.html`, `css/`, `j
 
 - 📄 [`relatorio.pdf`](relatorio.pdf): decisões de design, heurísticas de Nielsen, acessibilidade com contrastes medidos, protocolo de teste de usabilidade com SUS, roteiro de slides e perguntas da banca
 - 📝 [`registro.md`](registro.md): registro de cada pedido e resposta ao longo do desenvolvimento
-
+- 📝 [`SLIDES_APRESENTACAO.pdf`](SLIDES_APRESENTACAO.pdf): Slides para a apresentacao em sala de aula.
 ## ⚠️ Limitações conhecidas
 
 - Uso pessoal: sem contas de usuário nem sincronização entre dispositivos
 - Notificações funcionam apenas com o navegador aberto
 - Testado em Edge (Chromium); Lighthouse, leitor de tela e teste de usabilidade com pessoas ainda não foram realizados
+- Precisa de refinamento na UX/UI fazer tudo em one shot o resultado não fica bom
 
 ## 👥 Autoria
 
